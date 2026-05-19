@@ -1,0 +1,15 @@
+{
+  "session_id": "20260517_194922",
+  "title": "quiz on CEH",
+  "started_at": "2026-05-17 19:49:22",
+  "exported_at": "2026-05-17 20:28:16",
+  "total_questions": 1,
+  "exchanges": [
+    {
+      "timestamp": "19:50",
+      "mode": "quiz",
+      "question": "quiz on CEH",
+      "answer": "Not enough context to generate a quiz on this topic.\n\nSources: chapitre_prompt_engineering.pdf (page 23), chapitre_prompt_engineering.pdf (page 34), chapitre_intro_ia_generative.pdf (page 27), chapitre_prompt_engineering.pdf (page 8), chapitre_prompt_engineering.pdf (page 48)"
+    }
+  ]
+}

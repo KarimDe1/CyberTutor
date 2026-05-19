@@ -1,0 +1,184 @@
+{
+  "id": "20260517_211031",
+  "title": "Quiz on network attacks",
+  "started_at": "2026-05-17 21:10:31",
+  "saved_at": "2026-05-17 21:14:26",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Quiz on network attacks",
+      "mode": "quiz",
+      "time": "21:10"
+    },
+    {
+      "role": "assistant",
+      "content": "**Question:** What type of attack is a denial-of-service (DoS) attack an example of, in terms of the elements of security it targets?\n\nA) Attack on Confidentiality\nB) Attack on Authenticity\nC) Attack on Integrity\nD) Attack on Availability\n\n**Correct answer:** D\n**Explanation:** According to the provided context, a denial-of-service (DoS) attack targets the availability element of security. This is because a DoS attack aims to make a system or network unavailable to its intended users.\n**Sources:** CEH EXAM GUIDEpdf.pdf, page 49",
+      "chunks": [
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 49,
+          "cert": "CEH",
+          "preview": "the contents of the pen test report will be covered in the last chapter of this book. Goals Attackers Try to Achieve Whether perpetuated by an ethical hacker or malicious hacker, all attacks are an at"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 56,
+          "cert": "CEH",
+          "preview": "12 Chapter 1 n Introduction to Ethical Hacking, Ethics, and Legality Identifying Types of Ethical Hacks Ethical hackers use many different methods to breach an organization’s security during a  simula"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 319,
+          "cert": "CEH",
+          "preview": "A. Operational B. Technical C. Internet D. Physical 5. A hacker who plants a rogue wireless access point on a network in order to sniff the traffic  on the wired network from outside the building is c"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 423,
+          "cert": "CEH",
+          "preview": "Ethernet networks, 240 – 242, 241 EtherPeek sniffer, 161 ethical hacking overview, 1 actions, 5 black hats, 4 definition, 2 – 3 exam essentials, 23 – 24 gray hats, 4 – 5 hacker goals, 5 – 6 hacker ski"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 57,
+          "cert": "CEH",
+          "preview": "types of attacks. Attacks can be categorized as either passive  or active. Passive and active  attacks are used on both network security infrastructures and on hosts. Active attacks alter  the system "
+        }
+      ],
+      "mode": "quiz",
+      "time": "21:10"
+    },
+    {
+      "role": "user",
+      "content": "Quiz on CEH certificate",
+      "mode": "quiz",
+      "time": "21:10"
+    },
+    {
+      "role": "assistant",
+      "content": "**Question:** What information can be viewed when clicking the Details tab of a digital certificate in a web browser?\n\nA) The certification path and root CA\nB) The public key and issuer's name\nC) The contents of the digital certificate, including the public key\nD) The expiration date and revocation status\n\n**Correct answer:** C) The contents of the digital certificate, including the public key\n**Explanation:** According to the provided context, clicking the Details tab allows you to view the contents of the digital certificate, and it's especially important to remember that the public key is sent with the certificate.\n**Sources:** CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 58)",
+      "chunks": [
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 58,
+          "cert": "CEH",
+          "preview": "Chapter 2: Cryptography 101  43 CEH Certified Ethical Hacker All-in-One Exam Guide   42 All-in-1 /CEH Certified Ethical Hacker Exam Guide / Walker / 229-4 All-in-1 /CEH Certified Ethical Hacker Exam G"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 29,
+          "cert": "CEH",
+          "preview": "Introduction  xxiii Tips for Taking the CEH Exam Here are some general tips for taking your exam successfully: Bring two forms of ID with you. One must be a photo ID, such as a driver’s license. N N T"
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 1,
+          "cert": "CEH",
+          "preview": "this publication and CD will ensure passing any exam. CEH is a trademark or registered trademark of EC-Council in  the United States and certain other countries. All other trademarks are trademarks of"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 29,
+          "cert": "CEH",
+          "preview": "N N There will be questions with multiple correct responses. When there is more than N N one correct answer, a message at the bottom of the screen will prompt you to either  “Choose two” or “Choose al"
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 27,
+          "cert": "CEH",
+          "preview": "Introduction The Certified Ethical Hacker (CEH) exam was developed by the International Council of  E-Commerce Consultants (EC-Council) to provide an industry-wide means of certifying  the competency "
+        }
+      ],
+      "mode": "quiz",
+      "time": "21:10"
+    },
+    {
+      "role": "user",
+      "content": "explain",
+      "mode": "cours",
+      "time": "21:14"
+    },
+    {
+      "role": "assistant",
+      "content": "**Definition:** Social engineering is a type of attack that involves manipulating individuals into divulging confidential information or performing certain actions that compromise security. It can be computer-based or human-based, using interaction and conversation to gather useful information. Social engineering attacks can take many forms, including phishing, impersonation, and dumpster diving.\n\n**How it works:** Social engineering attacks work by exploiting human psychology and behavior, rather than technical vulnerabilities. Attackers use various tactics, such as creating a sense of urgency or trust, to manipulate individuals into revealing sensitive information or performing certain actions. For example, an attacker may impersonate an employee or executive to gain physical access to restricted areas, or use dumpster diving to find written-down passwords or other sensitive information.\n\n**Exam tip:** Remember that social engineering attacks often rely on human psychology and behavior, rather than technical vulnerabilities, and that insider attacks, including those carried out by disgruntled employees, can be a significant threat to network security.\n\n**Sources:** \n- CEH EXAM GUIDEpdf.pdf (pages 76, 219)\n- CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (pages 29, 210, 229)",
+      "chunks": [
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 76,
+          "cert": "CEH",
+          "preview": "Understand insider attacksÛ Û Understand identity theftÛ Û Describe phishing attacksÛ Û Understand online scamsÛ Û Understand URL obfuscationÛ Û Social-engineering countermeasuresÛ Û 525203c02.indd   "
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 29,
+          "cert": "CEH",
+          "preview": "vulnerabilities built into them. Applications on a network are a goldmine   for most hackers. •\t Shrink-wrap code attacks These attacks take advantage of the built-in code  and scripts most off-the-sh"
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 210,
+          "cert": "CEH",
+          "preview": "fortunately it also represents a glaring weakness in security that attackers gleefully, and  very successfully, take advantage of. EXAM TIP Most of this section and chapter deal with insider attacks— "
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 219,
+          "cert": "CEH",
+          "preview": "net were receiving some sort of traffic at their maximum 1.54 megabit rate, while their  outbound traffic had fallen to nearly zero. They were drowning in a flood of malicious  traffic and valid traff"
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 229,
+          "cert": "CEH",
+          "preview": "computer-based. Human-based social engineering uses interaction in conversation or  other circumstances between people to gather useful information. Dumpster diving is an attack where the hacker digs "
+        }
+      ],
+      "mode": "cours",
+      "time": "21:14"
+    },
+    {
+      "role": "user",
+      "content": "give me quiz",
+      "mode": "quiz",
+      "time": "21:14"
+    },
+    {
+      "role": "assistant",
+      "content": "Not enough context to generate a quiz on this topic.\n\nSources: CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 16), chapitre_prompt_engineering.pdf (page 34), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 15), CEH EXAM GUIDEpdf.pdf (page 29), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 6)",
+      "chunks": [
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 16,
+          "cert": "CEH",
+          "preview": "book is written for)—and every single time I’ve seen questions that seemed  so far out of the loop I wasn’t sure I was taking the right exam. When you  see them, don’t panic. Use deductive reasoning a"
+        },
+        {
+          "source": "chapitre_prompt_engineering.pdf",
+          "page": 34,
+          "cert": "General",
+          "preview": "Exemples concrets en éducation créer une fiche de révision; générer un quiz progressif; adapter un contenu pour des débutants; produire un corrigé commenté; simuler un oral d’examen. Exemple de prompt"
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 15,
+          "cert": "CEH",
+          "preview": "testable material. Don’t just discount them as simply “neat”—some of the  circumstances and tools described in these sidebars may prove the difference  in correctly answering a question or two on the "
+        },
+        {
+          "source": "CEH EXAM GUIDEpdf.pdf",
+          "page": 29,
+          "cert": "CEH",
+          "preview": "Introduction  xxiii Tips for Taking the CEH Exam Here are some general tips for taking your exam successfully: Bring two forms of ID with you. One must be a photo ID, such as a driver’s license. N N T"
+        },
+        {
+          "source": "CEH Certified Ethical Hacker All-in-One Exam Guide.pdf",
+          "page": 6,
+          "cert": "CEH",
+          "preview": "Index   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 373 ix FM.indd   9 8/2/11   8:34 PM"
+        }
+      ],
+      "mode": "quiz",
+      "time": "21:14"
+    }
+  ]
+}

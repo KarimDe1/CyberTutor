@@ -1,0 +1,15 @@
+{
+  "session_id": "20260517_195156",
+  "title": "Quiz on network attacks",
+  "started_at": "2026-05-17 19:51:56",
+  "exported_at": "2026-05-17 21:11:37",
+  "total_questions": 1,
+  "exchanges": [
+    {
+      "timestamp": "19:54",
+      "mode": "quiz",
+      "question": "Quiz on network attacks",
+      "answer": "**Question:** What type of attack is a denial-of-service (DoS) attack an example of, in terms of the elements of security it targets?\n\nA) Attack on Confidentiality\nB) Attack on Authenticity\nC) Attack on Integrity\nD) Attack on Availability\n\n**Correct answer:** D\n**Explanation:** According to the provided context, a denial-of-service (DoS) attack targets the availability element of security. This is because a DoS attack aims to make a system or network unavailable to its intended users.\n**Sources:** CEH EXAM GUIDEpdf.pdf, page 49"
+    }
+  ]
+}

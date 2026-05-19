@@ -1,0 +1,15 @@
+{
+  "session_id": "20260513_221621",
+  "title": "What is a SQL injection?",
+  "started_at": "2026-05-13 22:16:21",
+  "exported_at": "2026-05-17 19:31:49",
+  "total_questions": 1,
+  "exchanges": [
+    {
+      "timestamp": "19:31",
+      "mode": "cours",
+      "question": "What is a SQL injection?",
+      "answer": "**Definition:** I cannot find a definition of SQL injection in the provided documents, as they appear to be related to prompt engineering and IA Générative. \n**How it works:** I cannot find this information in the provided documents.\n**Exam tip:** I cannot find this information in the provided documents.\n**Sources:** chapitre_prompt_engineering.pdf (pages 1, 2, 8, 45, 48)"
+    }
+  ]
+}

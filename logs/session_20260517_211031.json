@@ -1,0 +1,33 @@
+{
+  "session_id": "20260517_211031",
+  "title": "Quiz on network attacks",
+  "started_at": "2026-05-17 21:10:31",
+  "exported_at": "2026-05-17 21:14:27",
+  "total_questions": 4,
+  "exchanges": [
+    {
+      "timestamp": "21:10",
+      "mode": "quiz",
+      "question": "Quiz on network attacks",
+      "answer": "**Question:** What type of attack is a denial-of-service (DoS) attack an example of, in terms of the elements of security it targets?\n\nA) Attack on Confidentiality\nB) Attack on Authenticity\nC) Attack on Integrity\nD) Attack on Availability\n\n**Correct answer:** D\n**Explanation:** According to the provided context, a denial-of-service (DoS) attack targets the availability element of security. This is because a DoS attack aims to make a system or network unavailable to its intended users.\n**Sources:** CEH EXAM GUIDEpdf.pdf, page 49"
+    },
+    {
+      "timestamp": "21:10",
+      "mode": "quiz",
+      "question": "Quiz on CEH certificate",
+      "answer": "**Question:** What information can be viewed when clicking the Details tab of a digital certificate in a web browser?\n\nA) The certification path and root CA\nB) The public key and issuer's name\nC) The contents of the digital certificate, including the public key\nD) The expiration date and revocation status\n\n**Correct answer:** C) The contents of the digital certificate, including the public key\n**Explanation:** According to the provided context, clicking the Details tab allows you to view the contents of the digital certificate, and it's especially important to remember that the public key is sent with the certificate.\n**Sources:** CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 58)"
+    },
+    {
+      "timestamp": "21:14",
+      "mode": "cours",
+      "question": "explain",
+      "answer": "**Definition:** Social engineering is a type of attack that involves manipulating individuals into divulging confidential information or performing certain actions that compromise security. It can be computer-based or human-based, using interaction and conversation to gather useful information. Social engineering attacks can take many forms, including phishing, impersonation, and dumpster diving.\n\n**How it works:** Social engineering attacks work by exploiting human psychology and behavior, rather than technical vulnerabilities. Attackers use various tactics, such as creating a sense of urgency or trust, to manipulate individuals into revealing sensitive information or performing certain actions. For example, an attacker may impersonate an employee or executive to gain physical access to restricted areas, or use dumpster diving to find written-down passwords or other sensitive information.\n\n**Exam tip:** Remember that social engineering attacks often rely on human psychology and behavior, rather than technical vulnerabilities, and that insider attacks, including those carried out by disgruntled employees, can be a significant threat to network security.\n\n**Sources:** \n- CEH EXAM GUIDEpdf.pdf (pages 76, 219)\n- CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (pages 29, 210, 229)"
+    },
+    {
+      "timestamp": "21:14",
+      "mode": "quiz",
+      "question": "give me quiz",
+      "answer": "Not enough context to generate a quiz on this topic.\n\nSources: CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 16), chapitre_prompt_engineering.pdf (page 34), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 15), CEH EXAM GUIDEpdf.pdf (page 29), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 6)"
+    }
+  ]
+}

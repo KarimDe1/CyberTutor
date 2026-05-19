@@ -1,0 +1,15 @@
+{
+  "session_id": "20260517_193011",
+  "title": "Quiz on network attacks",
+  "started_at": "2026-05-17 19:30:11",
+  "exported_at": "2026-05-17 19:31:05",
+  "total_questions": 1,
+  "exchanges": [
+    {
+      "timestamp": "19:30",
+      "mode": "quiz",
+      "question": "Quiz on network attacks",
+      "answer": "Not enough context to generate a quiz on this topic.\n\nSources: chapitre_prompt_engineering.pdf (page 34), chapitre_intro_ia_generative.pdf (page 8), chapitre_prompt_engineering.pdf (page 10), chapitre_prompt_engineering.pdf (page 50), chapitre_prompt_engineering.pdf (page 27)"
+    }
+  ]
+}

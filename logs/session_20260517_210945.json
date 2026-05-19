@@ -1,0 +1,27 @@
+{
+  "session_id": "20260517_210945",
+  "title": "Explain HTTPS protocol",
+  "started_at": "2026-05-17 21:09:45",
+  "exported_at": "2026-05-17 21:11:33",
+  "total_questions": 3,
+  "exchanges": [
+    {
+      "timestamp": "21:09",
+      "mode": "cours",
+      "question": "Explain HTTPS protocol",
+      "answer": "**Definition:** The Hypertext Transfer Protocol Secure (HTTPS) is a secure version of the HTTP protocol used to access secure web servers. It provides encrypted communication and secure identification of a web server. HTTPS is a hybrid of the HTTP and SSL/TLS protocols.\n\n**How it works:** HTTPS works by combining the standard HTTP protocol with the SSL/TLS protocol to provide encryption and secure identification of a web server. The SSL/TLS protocol uses an RSA algorithm to authenticate the client and server, and then encrypts the data transmitted between them. This ensures that any data exchanged between the client and server remains confidential and cannot be intercepted or read by unauthorized parties.\n\n**Exam tip:** Remember that HTTPS is a secure version of HTTP, and it uses SSL/TLS to provide encryption and secure identification of a web server. This is an important concept to understand for the CEH certification exam.\n\n**Sources:** \n- CEH EXAM GUIDEpdf.pdf, page 411\n- CEH Certified Ethical Hacker All-in-One Exam Guide.pdf, page 364\n- CEH Certified Ethical Hacker All-in-One Exam Guide.pdf, page 61"
+    },
+    {
+      "timestamp": "21:10",
+      "mode": "cours",
+      "question": "what is CEH certificate ?",
+      "answer": "**Definition:** A CEH (Certified Ethical Hacker) certificate is an electronic file that verifies a user's identity and provides non-repudiation throughout a system. It is issued by a Certificate Authority (CA) and contains information such as the version, serial number, and subject. The CEH certification is a credential granted to security professionals who have demonstrated the knowledge and skills needed to perform security audits and penetration testing.\n\n**How it works:** The CEH certificate is created and issued by a Certificate Authority (CA), which keeps track of all certificates within the system and maintains a Certificate Revocation List (CRL). The certificate contains various fields, including the version, serial number, and subject, and is used to establish authenticity. The public key is sent with the certificate, allowing for secure communication.\n\n**Exam tip:** It's essential to remember the contents of a digital certificate, including the version, serial number, and subject, as well as the role of the Certificate Authority (CA) in issuing and managing certificates.\n\n**Sources:** \n- CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (pages 57, 58, 65)\n- CEH EXAM GUIDEpdf.pdf (page 27)"
+    },
+    {
+      "timestamp": "21:10",
+      "mode": "quiz",
+      "question": "give me quiz",
+      "answer": "Not enough context to generate a quiz on this topic.\n\nSources: CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 16), chapitre_prompt_engineering.pdf (page 34), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 15), CEH EXAM GUIDEpdf.pdf (page 29), CEH Certified Ethical Hacker All-in-One Exam Guide.pdf (page 6)"
+    }
+  ]
+}
